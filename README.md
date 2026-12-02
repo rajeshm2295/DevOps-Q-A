@@ -17,8 +17,10 @@ My primary responsibility is to maintain the stability, availability, and perfor
 Apart from my technical responsibilities, I also handle Shift Lead activities. During P1 incidents, I initiate and manage War Rooms, coordinate with cross-functional teams, drive troubleshooting activities, and prepare RCA documents.
 I also create and maintain SOPs, runbooks, and knowledge base articles to improve operational efficiency. Additionally, I conduct daily internal and client meetings and coordinate operational activities with my team.
 My main focus is on production reliability, proactive monitoring, incident management, and continuous operational improvement. Thank you.”
+
 Important CV consistency check: the CV version supplied lists ACL Digital from February 2024 onward and earlier roles from January 2015. It also says “5+ years AWS Cloud, Microsoft Azure Cloud and DevOps.” Make sure the years you quote in the interview match the final resume and your actual responsibilities. Do not give different experience numbers in different rounds.
-2. My responsibilities – short answer
+
+3. My responsibilities – short answer
 Monitor production infrastructure, applications, APIs, and user experience.
 Validate alerts using dashboards, metrics, logs, and synthetic checks.
 Perform initial troubleshooting and coordinate with Application, DevOps, Database, Cloud, and Infrastructure teams.
@@ -27,7 +29,8 @@ Track incident timeline, stakeholder communication, mitigation, recovery, and RC
 Create and maintain SOPs, runbooks, RCA documents, and knowledge-base articles.
 Improve monitoring quality, reduce false positives, and automate operational workflows.
 Support shift handovers and guide L1 engineers.
-3. How I describe my hands-on depth
+
+4. How I describe my hands-on depth
 Use clear distinctions:
 Hands-on / owned: tasks I personally configured, executed, tested, or maintained.
 Operations / monitoring: systems I monitored and troubleshot, while another engineering team owned code or platform changes.
